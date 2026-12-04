@@ -31,6 +31,7 @@ h3{text-align:center}
 footer{background:var(--k);color:var(--cr);text-align:center;padding:44px 18px;margin-top:30px;border-top:10px solid var(--pk)}
 @keyframes f{50%{transform:translateY(-12px) rotate(8deg)}}@keyframes m{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;min-height:54px}
 </style>
 </head>
 <body>
@@ -56,7 +57,7 @@ footer{background:var(--k);color:var(--cr);text-align:center;padding:44px 18px;m
 <label for="tgl">Tanggal</label><input id="tgl" type="date" required>
 <label for="alamat">Alamat dan catatan</label><textarea id="alamat" rows="3" required></textarea>
 <p><button class="btn">Simpan Pesanan</button></p>
-<small>Ini demo: pesanan hanya tersimpan di perangkatmu dan tidak dikirim ke mana pun.</small></form>
+</form>
 <h3>Daftar Pesanan (<span id="n">0</span>)</h3><div class="grid" id="orders"></div></section>
 <section id="tips"><h2>Tips Memakai Jasa</h2><div class="grid">
 <div class="card">📋 Jelaskan kebutuhanmu dengan rinci.</div>
