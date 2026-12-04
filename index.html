@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeresinAja - Jasa Harian</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Space+Grotesk:wght@400;600;700&display=swap');
+:root{--k:#17130f;--cr:#fff6e5;--y:#ffd23f;--pk:#ff6fb5;--bl:#4d7cff;--gr:#3ddc97;--or:#ff7a3d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{overflow-x:clip;margin:0;font:16px/1.6 'Space Grotesk',system-ui,sans-serif;color:var(--k);background:var(--cr) radial-gradient(#17130f22 1.2px,transparent 1.2px) 0 0/22px 22px}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05}
+nav{position:sticky;top:10px;z-index:5;max-width:820px;margin:10px auto;width:calc(100% - 20px);display:flex;gap:16px;padding:12px 18px;overflow-x:auto;white-space:nowrap;background:#fff;border:3px solid var(--k);border-radius:99px;box-shadow:5px 5px 0 var(--k)}
+nav a{color:var(--k);text-decoration:none;font-weight:600}nav b{margin-right:auto}
+section,header{max-width:820px;margin:auto;padding:40px 18px;scroll-margin-top:70px}
+header{text-align:center}
+h1{font-size:clamp(46px,13vw,92px);margin:18px 0}h1 span{display:inline-block;background:var(--pk);border:3px solid var(--k);box-shadow:7px 7px 0 var(--k);padding:0 16px;transform:rotate(-3deg)}
+h2{display:table;margin:0 auto 22px;font-size:30px;background:var(--y);border:3px solid var(--k);box-shadow:5px 5px 0 var(--k);padding:8px 18px;transform:rotate(-1.5deg)}
+.float{display:flex;justify-content:center;gap:14px}.float i{font-style:normal;font-size:38px;width:72px;height:72px;display:grid;place-items:center;background:var(--y);border:3px solid var(--k);border-radius:50%;box-shadow:4px 4px 0 var(--k);animation:f 2.4s ease-in-out infinite}.float i:nth-child(2){background:var(--bl);animation-delay:.4s}.float i:nth-child(3){background:var(--gr);animation-delay:.8s}
+.run{overflow:hidden;white-space:nowrap;background:var(--k);color:var(--y);padding:12px 0;transform:rotate(-2deg) scale(1.03);font-weight:700;font-size:20px;margin:14px 0}.run div{display:inline-block;animation:m 18s linear infinite}
+.btn{display:inline-block;font:700 16px 'Space Grotesk',sans-serif;color:var(--k);background:var(--gr);border:3px solid var(--k);border-radius:14px;padding:12px 22px;margin:6px;box-shadow:5px 5px 0 var(--k);text-decoration:none;cursor:pointer;transition:.15s}.btn:hover,.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--k)}.alt{background:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:3px solid var(--k);border-radius:20px;padding:20px;box-shadow:7px 7px 0 var(--k);overflow-wrap:anywhere;transition:.2s}.grid .card:hover{transform:rotate(-2deg) scale(1.03)}.card h3{margin:6px 0;font-size:22px}
+#list .card:nth-child(6n+1),#tips .card:nth-child(1){background:var(--y)}#list .card:nth-child(6n+2),#tips .card:nth-child(2){background:var(--pk)}#list .card:nth-child(6n+3),#tips .card:nth-child(3){background:var(--gr)}#list .card:nth-child(6n+4),#tips .card:nth-child(4){background:#9db6ff}#list .card:nth-child(6n+5){background:var(--or)}#list .card:nth-child(6n){background:#c9a7ff}
+#list .card b{display:inline-block;background:#fff;border:2px solid var(--k);border-radius:99px;padding:3px 14px}
+#biaya .card{background:#9db6ff}#pesan form{background:#ffb3d7}#lokasi .card{background:var(--gr)}
+label{display:block;margin:10px 0 4px;font-weight:700}
+input,select,textarea{width:100%;font:inherit;padding:12px;color:var(--k);background:#fff;border:3px solid var(--k);border-radius:12px}input:focus,select:focus,textarea:focus{outline:0;box-shadow:4px 4px 0 var(--k)}
+output{display:block;font:800 44px 'Bricolage Grotesque',sans-serif;background:#fff;border:3px dashed var(--k);border-radius:14px;text-align:center;margin:14px 0 6px}
+h3{text-align:center}
+footer{background:var(--k);color:var(--cr);text-align:center;padding:44px 18px;margin-top:30px;border-top:10px solid var(--pk)}
+@keyframes f{50%{transform:translateY(-12px) rotate(8deg)}}@keyframes m{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><b>BeresinAja</b><a href="#layanan">Layanan</a><a href="#biaya">Biaya</a><a href="#pesan">Pesan</a><a href="#tips">Tips</a><a href="#lokasi">Lokasi</a></nav>
+<header>
+<div class="float"><i>🧹</i><i>❄️</i><i>🔧</i></div>
+<h1>Urusan rumah repot? <span>Beresin aja.</span></h1>
+<p>Cari jasa harian, hitung perkiraan biaya, dan catat pesananmu dalam satu halaman.</p>
+<a class="btn" href="#layanan">Cari Jasa</a><a class="btn alt" href="#pesan">Pesan Sekarang</a>
+</header>
+<div class="run" aria-hidden="true"><div>★ BERSIH RUMAH ★ SERVIS AC ★ LAUNDRY ★ LEDENG ★ SERVIS LAPTOP ★ LES PRIVAT ★ BERSIH RUMAH ★ SERVIS AC ★ LAUNDRY ★ LEDENG ★ SERVIS LAPTOP ★ LES PRIVAT ★ BERSIH RUMAH ★ SERVIS AC ★ LAUNDRY ★ LEDENG ★ SERVIS LAPTOP ★ LES PRIVAT ★ BERSIH RUMAH ★ SERVIS AC ★ LAUNDRY ★ LEDENG ★ SERVIS LAPTOP ★ LES PRIVAT </div></div>
+<section id="layanan"><h2>Layanan Kami</h2>
+<input id="cari" placeholder="Cari jasa, misalnya: AC" aria-label="Cari jasa">
+<p><small>Harga adalah contoh.</small></p>
+<div class="grid" id="list"></div><p id="kosong" hidden>Jasa tidak ditemukan.</p></section>
+<section id="biaya"><h2>Kalkulator Biaya</h2><div class="card">
+<label for="j1">Jenis jasa</label><select id="j1"></select>
+<label for="qty">Jumlah (<span id="sat"></span>)</label><input id="qty" type="number" min="0" value="1">
+<output id="total"></output><small>Perkiraan saja, belum termasuk transportasi.</small></div></section>
+<section id="pesan"><h2>Form Pemesanan</h2><form class="card" id="form">
+<label for="nama">Nama</label><input id="nama" required>
+<label for="j2">Jenis jasa</label><select id="j2"></select>
+<label for="tgl">Tanggal</label><input id="tgl" type="date" required>
+<label for="alamat">Alamat dan catatan</label><textarea id="alamat" rows="3" required></textarea>
+<p><button class="btn">Simpan Pesanan</button></p>
+<small>Ini demo: pesanan hanya tersimpan di perangkatmu dan tidak dikirim ke mana pun.</small></form>
+<h3>Daftar Pesanan (<span id="n">0</span>)</h3><div class="grid" id="orders"></div></section>
+<section id="tips"><h2>Tips Memakai Jasa</h2><div class="grid">
+<div class="card">📋 Jelaskan kebutuhanmu dengan rinci.</div>
+<div class="card">💰 Sepakati harga sebelum pekerjaan dimulai.</div>
+<div class="card">🕒 Pesan lebih awal untuk akhir pekan.</div>
+<div class="card">🔒 Simpan barang berharga di tempat aman.</div></div></section>
+<section id="lokasi"><h2>Cari Jasa Terdekat</h2><div class="card">
+<label for="kota">Daerah kamu</label><input id="kota" placeholder="Contoh: Depok">
+<p><a class="btn" id="map" target="_blank" rel="noopener">Cari di Google Maps</a></p></div></section>
+<footer><b>BeresinAja © 2026</b><br>Dibuat oleh <b>Fawwaz Febryanka</b> · NIM 065<br><small>Website tugas / demo</small></footer>
+<script>
+const D=[["🧹","Bersih Rumah","Sapu, pel, dan rapikan ruangan.",35000,"jam"],["❄️","Servis AC","Cuci dan cek AC.",80000,"unit"],["🧺","Laundry","Cuci, kering, dan setrika.",8000,"kg"],["🔧","Tukang Ledeng","Keran bocor dan saluran mampet.",75000,"kunjungan"],["💻","Servis Laptop","Instal ulang dan perawatan.",100000,"unit"],["📚","Les Privat","Pendampingan belajar di rumah.",60000,"sesi"]];
+const $=i=>document.getElementById(i),rp=v=>"Rp"+v.toLocaleString("id-ID");
+D.forEach((d,i)=>{for(const s of[$("j1"),$("j2")])s.add(new Option(d[1],i))});
+function show(){const q=$("cari").value.toLowerCase(),f=D.filter(d=>(d[1]+d[2]).toLowerCase().includes(q));
+$("list").innerHTML=f.map(d=>`<div class="card"><div style="font-size:30px">${d[0]}</div><h3>${d[1]}</h3><p>${d[2]}</p><b>${rp(d[3])}/${d[4]}</b></div>`).join("");$("kosong").hidden=f.length>0}
+function hit(){const d=D[$("j1").value];$("sat").textContent=d[4];$("total").textContent=rp(d[3]*Math.max(0,+$("qty").value||0))}
+let O=[];try{O=JSON.parse(localStorage.getItem("pesanan"))||[]}catch(e){}
+function draw(){$("n").textContent=O.length;$("orders").replaceChildren(...O.map((o,i)=>{const c=document.createElement("div");c.className="card";c.style.whiteSpace="pre-line";c.textContent=`${o.j}\n${o.n} · ${o.t}\n${o.a}\n`;const b=document.createElement("button");b.className="btn alt";b.textContent="Hapus";b.onclick=()=>{O.splice(i,1);save()};c.append(b);return c}))}
+function save(){try{localStorage.setItem("pesanan",JSON.stringify(O))}catch(e){}draw()}
+$("form").onsubmit=e=>{e.preventDefault();O.push({n:$("nama").value,j:D[$("j2").value][1],t:$("tgl").value,a:$("alamat").value});save();e.target.reset()};
+function peta(){$("map").href="https://www.google.com/maps/search/"+encodeURIComponent("jasa "+$("kota").value)}
+$("cari").oninput=show;$("j1").onchange=$("qty").oninput=hit;$("kota").oninput=peta;
+show();hit();draw();peta();
+</script>
+</body>
+</html>
